@@ -47,8 +47,8 @@
   <header class="nav" id="nav">
     <div class="container nav__inner">
       <a href="#top" class="nav__brand">
-        <span class="te">డీడీయూ-జీకేవై <em>ఆంధ్రప్రదేశ్</em></span>
-        <span class="en" lang="en">DDU-GKY <em>Andhra Pradesh</em></span>
+        <span class="te"><b class="nav__brand-name">డీడీయూ-జీకేవై</b>, భట్టిప్రోలు కేంద్రం, <em>ఆంధ్రప్రదేశ్</em></span>
+        <span class="en" lang="en"><b class="nav__brand-name">DDU-GKY</b>, Bhattiprolu Center, <em>Andhra Pradesh</em></span>
       </a>
       <button class="nav__toggle" aria-label="Open menu / మెనూ తెరవండి" aria-expanded="false" aria-controls="nav-links">
         <span></span><span></span><span></span>
@@ -80,7 +80,7 @@
       <div class="container hero__inner">
         <div class="hero__copy reveal">
           <p class="eyebrow"><span class="dot"></span>
-            <span class="bi"><span class="te">గ్రామీణ యువతకు ప్రవేశాలు ప్రారంభం</span><span class="en" lang="en">Admissions open for rural youth</span></span>
+            <span class="bi"><span class="te">భట్టిప్రోలు, బాపట్ల జిల్లా మరియు పరిసర ప్రాంతాల గ్రామీణ యువతకు ప్రవేశాలు ప్రారంభం</span><span class="en" lang="en">Admissions open for rural youth in and near Bhattiprolu, Bapatla District</span></span>
           </p>
           <h1>
             <span class="hero__telugu te">నైపుణ్యం నేర్చుకోండి · ఉద్యోగం పొందండి<br/><span class="gradient-text">మీ భవిష్యత్తును మార్చుకోండి</span></span>
@@ -129,7 +129,7 @@
       <!-- Key scheme facts -->
       <div class="container">
         <ul class="stats reveal">
-          <li><strong><span data-count="15">15</span>–<span data-count="35">35</span></strong><span class="te">వయస్సు (సంవత్సరాలు)</span><span class="en" lang="en">Age group (yrs)</span></li>
+          <li><strong><span data-count="18">18</span>–<span data-count="35">35</span></strong><span class="te">వయస్సు (సంవత్సరాలు)</span><span class="en" lang="en">Age group (yrs)</span></li>
           <li><strong><span data-count="576">576</span>+</strong><span class="te">శిక్షణ గంటలు (కనీసం)</span><span class="en" lang="en">Training hours (min.)</span></li>
           <li><strong><span data-count="70">70</span>%</strong><span class="te">కనీస ఉద్యోగ కల్పన లక్ష్యం</span><span class="en" lang="en">Minimum placement mandate</span></li>
           <li><strong>₹<span data-count="0">0</span></strong><span class="te">అభ్యర్థికి ఖర్చు</span><span class="en" lang="en">Cost to the candidate</span></li>
@@ -268,7 +268,7 @@
             <label><input type="checkbox" class="elig-box" />
               <span class="bi"><span class="te">నా నివాసం గ్రామీణ ప్రాంతంలో ఉంది</span><span class="en" lang="en">I am from a rural area</span></span></label>
             <label><input type="checkbox" class="elig-box" />
-              <span class="bi"><span class="te">నా వయస్సు 15 నుండి 35 సంవత్సరాల మధ్య ఉంది (ప్రత్యేక వర్గాలకు 45 వరకు)</span><span class="en" lang="en">I am between 15 and 35 years old (up to 45 for special groups)</span></span></label>
+              <span class="bi"><span class="te">నా వయస్సు 18 నుండి 35 సంవత్సరాల మధ్య ఉంది (ప్రత్యేక వర్గాలకు 45 వరకు)</span><span class="en" lang="en">I am between 18 and 35 years old (up to 45 for special groups)</span></span></label>
             <label><input type="checkbox" class="elig-box" />
               <span class="bi"><span class="te">మాది పేద కుటుంబం (ఉదా. SECC / NRLM / MGNREGA జాబితాలో ఉంది, లేదా BPL / రేషన్ కార్డు ఉంది)</span><span class="en" lang="en">My household is poor (e.g. listed in SECC / NRLM / MGNREGA records, or holds a BPL / ration card)</span></span></label>
             <label><input type="checkbox" class="elig-box" />
@@ -280,7 +280,7 @@
           <li>
             <span class="elig__icon">🎂</span>
             <div>
-              <h3><span class="te">వయస్సు 15 – 35 సంవత్సరాలు</span><span class="en" lang="en">Age 15 – 35 years</span></h3>
+              <h3><span class="te">వయస్సు 18 – 35 సంవత్సరాలు</span><span class="en" lang="en">Age 18 – 35 years</span></h3>
               <p class="te">మహిళలు, దివ్యాంగులు, ట్రాన్స్‌జెండర్ వ్యక్తులు, PVTGలు మరియు ఇతర ప్రత్యేక వర్గాలకు 45 సంవత్సరాల వరకు సడలింపు.</p>
               <p class="en" lang="en">Relaxed up to 45 years for women, PwD, transgender persons, PVTGs and other special groups.</p>
             </div>
@@ -360,53 +360,29 @@
       <div class="container">
         <div class="section__head reveal">
           <p class="kicker"><span class="te">రంగాలు &amp; ట్రేడ్‌లు</span><span class="en" lang="en">Sectors &amp; trades</span></p>
-          <h2><span class="te">మీ కలకు తగిన మార్గాన్ని ఎంచుకోండి</span><span class="en" lang="en">Pick a path that fits your dream</span></h2>
-          <p class="te">అందుబాటులో ఉన్న కోర్సులు శిక్షణ కేంద్రం మరియు జిల్లాను బట్టి మారుతాయి. కొన్ని ప్రముఖ రంగాలు క్రింద ఇవ్వబడ్డాయి.</p>
-          <p class="en" lang="en">Courses on offer vary by training centre and district. Some popular sectors are listed below.</p>
+          <h2><span class="te">భట్టిప్రోలు కేంద్రంలో మేము అందించే కోర్సులు</span><span class="en" lang="en">Courses that we offer here at Bhattiprolu Center</span></h2>
+          <p class="te">అన్ని కోర్సులు ఉచితం మరియు ఉద్యోగ నియామక సహాయంతో అందించబడతాయి.</p>
+          <p class="en" lang="en">All courses are free and come with placement support.</p>
         </div>
         <div class="filters reveal" role="tablist" aria-label="Filter sectors">
           <button class="filter is-active" data-filter="all" role="tab" aria-selected="true"><span class="te">అన్నీ</span><span class="en" lang="en">All</span></button>
-          <button class="filter" data-filter="service" role="tab" aria-selected="false"><span class="te">సేవలు</span><span class="en" lang="en">Services</span></button>
-          <button class="filter" data-filter="tech" role="tab" aria-selected="false"><span class="te">సాంకేతికత</span><span class="en" lang="en">Technology</span></button>
-          <button class="filter" data-filter="industry" role="tab" aria-selected="false"><span class="te">పరిశ్రమ</span><span class="en" lang="en">Industry</span></button>
         </div>
         <div class="courses">
+          <article class="course reveal" data-cat="tech"><span class="course__icon">📡</span>
+            <h3><span class="te">బ్రాడ్‌బ్యాండ్ టెక్నీషియన్</span><span class="en" lang="en">Broadband Technician</span></h3>
+            <p class="te">ఇంటర్నెట్ కనెక్షన్ల ఇన్‌స్టాలేషన్ మరియు మరమ్మతు</p><p class="en" lang="en">Installing and repairing internet connections</p></article>
           <article class="course reveal" data-cat="tech"><span class="course__icon">💻</span>
-            <h3><span class="te">ఐటీ &amp; ఐటీఈఎస్</span><span class="en" lang="en">IT &amp; ITeS</span></h3>
-            <p class="te">డేటా ఎంట్రీ, డొమెస్టిక్ BPO, కస్టమర్ కేర్</p><p class="en" lang="en">Data entry, domestic BPO, customer care</p></article>
-          <article class="course reveal" data-cat="service"><span class="course__icon">🏥</span>
-            <h3><span class="te">ఆరోగ్య సంరక్షణ</span><span class="en" lang="en">Healthcare</span></h3>
-            <p class="te">జనరల్ డ్యూటీ అసిస్టెంట్, హోమ్ హెల్త్ ఎయిడ్</p><p class="en" lang="en">General duty assistant, home health aide</p></article>
-          <article class="course reveal" data-cat="service"><span class="course__icon">🛍️</span>
-            <h3><span class="te">రిటైల్</span><span class="en" lang="en">Retail</span></h3>
-            <p class="te">సేల్స్ అసోసియేట్, స్టోర్ నిర్వహణ</p><p class="en" lang="en">Sales associate, store operations</p></article>
-          <article class="course reveal" data-cat="service"><span class="course__icon">🏨</span>
-            <h3><span class="te">ఆతిథ్యం &amp; పర్యాటకం</span><span class="en" lang="en">Hospitality &amp; Tourism</span></h3>
-            <p class="te">ఫుడ్ &amp; బెవరేజ్ సర్వీస్, ఫ్రంట్ ఆఫీస్</p><p class="en" lang="en">Food &amp; beverage service, front office</p></article>
-          <article class="course reveal" data-cat="industry"><span class="course__icon">🧵</span>
-            <h3><span class="te">దుస్తుల తయారీ</span><span class="en" lang="en">Apparel</span></h3>
-            <p class="te">కుట్టు మిషన్ ఆపరేటర్, క్వాలిటీ చెకర్</p><p class="en" lang="en">Sewing machine operator, quality checker</p></article>
-          <article class="course reveal" data-cat="industry"><span class="course__icon">🚗</span>
-            <h3><span class="te">ఆటోమొబైల్</span><span class="en" lang="en">Automotive</span></h3>
-            <p class="te">సర్వీస్ టెక్నీషియన్, ద్విచక్ర వాహన మరమ్మతు</p><p class="en" lang="en">Service technician, two-wheeler repair</p></article>
-          <article class="course reveal" data-cat="tech"><span class="course__icon">🔌</span>
-            <h3><span class="te">ఎలక్ట్రానిక్స్</span><span class="en" lang="en">Electronics</span></h3>
-            <p class="te">ఫీల్డ్ టెక్నీషియన్, మొబైల్ ఫోన్ మరమ్మతు</p><p class="en" lang="en">Field technician, mobile phone repair</p></article>
-          <article class="course reveal" data-cat="industry"><span class="course__icon">🏗️</span>
-            <h3><span class="te">నిర్మాణ రంగం</span><span class="en" lang="en">Construction</span></h3>
-            <p class="te">ఎలక్ట్రీషియన్, ప్లంబర్, మేస్త్రీ</p><p class="en" lang="en">Electrician, plumber, mason</p></article>
-          <article class="course reveal" data-cat="service"><span class="course__icon">🏦</span>
-            <h3><span class="te">బ్యాంకింగ్ &amp; ఫైనాన్స్</span><span class="en" lang="en">Banking &amp; Finance</span></h3>
-            <p class="te">బిజినెస్ కరస్పాండెంట్, అకౌంట్స్ అసిస్టెంట్</p><p class="en" lang="en">Business correspondent, accounts assistant</p></article>
-          <article class="course reveal" data-cat="industry"><span class="course__icon">📦</span>
-            <h3><span class="te">లాజిస్టిక్స్</span><span class="en" lang="en">Logistics</span></h3>
-            <p class="te">వేర్‌హౌస్ అసోసియేట్, డెలివరీ ఎగ్జిక్యూటివ్</p><p class="en" lang="en">Warehouse associate, delivery executive</p></article>
-          <article class="course reveal" data-cat="tech"><span class="course__icon">☀️</span>
-            <h3><span class="te">హరిత ఉద్యోగాలు</span><span class="en" lang="en">Green Jobs</span></h3>
-            <p class="te">సోలార్ ప్యానెల్ ఇన్‌స్టాలర్</p><p class="en" lang="en">Solar PV installer</p></article>
-          <article class="course reveal" data-cat="service"><span class="course__icon">💇</span>
-            <h3><span class="te">సౌందర్యం &amp; ఆరోగ్యం</span><span class="en" lang="en">Beauty &amp; Wellness</span></h3>
-            <p class="te">బ్యూటీ థెరపిస్ట్, హెయిర్ స్టైలిస్ట్</p><p class="en" lang="en">Beauty therapist, hair stylist</p></article>
+            <h3><span class="te">ఎంఎస్ ఆఫీస్ సూట్</span><span class="en" lang="en">MS Office Suite</span></h3>
+            <p class="te">వర్డ్, ఎక్సెల్, పవర్‌పాయింట్</p><p class="en" lang="en">Word, Excel, PowerPoint</p></article>
+          <article class="course reveal" data-cat="service"><span class="course__icon">🗣️</span>
+            <h3><span class="te">కమ్యూనికేషన్ సాఫ్ట్ స్కిల్స్</span><span class="en" lang="en">Communication Soft Skills</span></h3>
+            <p class="te">స్పోకెన్ ఇంగ్లీష్, ఆత్మవిశ్వాసం, బృంద పని</p><p class="en" lang="en">Spoken English, confidence, teamwork</p></article>
+          <article class="course reveal" data-cat="service"><span class="course__icon">🤝</span>
+            <h3><span class="te">ఇంటర్వ్యూ టెక్నిక్స్</span><span class="en" lang="en">Interview Techniques</span></h3>
+            <p class="te">రెజ్యూమ్ తయారీ, మాక్ ఇంటర్వ్యూలు</p><p class="en" lang="en">Resume writing, mock interviews</p></article>
+          <article class="course reveal" data-cat="service"><span class="course__icon">🚀</span>
+            <h3><span class="te">అడ్వాన్స్‌డ్ జాబ్ స్కిల్స్</span><span class="en" lang="en">Advanced Job Skills</span></h3>
+            <p class="te">కార్యాలయ మర్యాదలు, సమయ నిర్వహణ, సమస్య పరిష్కారం</p><p class="en" lang="en">Workplace etiquette, time management, problem solving</p></article>
         </div>
       </div>
     </section>
@@ -460,26 +436,20 @@
           <div class="apply__copy">
             <p class="kicker kicker--light"><span class="te">మొదటి అడుగు వేయండి</span><span class="en" lang="en">Take the first step</span></p>
             <h2><span class="te">ఒక్క నమోదుతో మీ కెరీర్ ప్రారంభమవుతుంది.</span><span class="en" lang="en">Your career starts with one registration.</span></h2>
-            <p class="te">అధికారిక డీడీయూ-జీకేవై అభ్యర్థి పోర్టల్‌లో నమోదు చేసుకోండి, లేదా సహాయం కోసం సీడాప్ లేదా మీ సమీప శిక్షణ కేంద్రాన్ని సంప్రదించండి.</p>
-            <p class="en" lang="en">Register on the official DDU-GKY candidate portal, or get in touch with SEEDAP or your nearest training centre for help.</p>
+            <p class="te">సహాయం కోసం భట్టిప్రోలు శిక్షణ కేంద్రాన్ని సంప్రదించండి.</p>
+            <p class="en" lang="en">Get in touch with Bhattiprolu training centre for help.</p>
             <div class="hero__cta">
-              <a href="https://kaushal.dord.gov.in/#/home" target="_blank" rel="noopener" class="btn btn--accent btn--lg">
-                <span class="bi"><span class="te">కౌశల్ పోర్టల్‌లో నమోదు చేసుకోండి</span><span class="en" lang="en">Register on the Kaushal portal</span></span>
-                <span aria-hidden="true">↗</span>
-              </a>
-              <a href="#contact" class="btn btn--ghost-light btn--lg">
+              <a href="#contact" class="btn btn--accent btn--lg">
                 <span class="bi"><span class="te">మమ్మల్ని సంప్రదించండి</span><span class="en" lang="en">Contact us</span></span>
               </a>
             </div>
           </div>
           <div class="apply__contact" id="contact">
             <h3><span class="te">సంప్రదించండి</span><span class="en" lang="en">Get in touch</span></h3>
-            <!-- TODO: replace the placeholder contact details below with official SEEDAP / centre details -->
             <ul>
-              <li><span class="apply__icon">📍</span><div><strong class="te">సీడాప్</strong><strong class="en" lang="en">SEEDAP</strong><small>[Office address, Andhra Pradesh]</small></div></li>
-              <li><span class="apply__icon">📞</span><div><strong class="te">హెల్ప్‌లైన్</strong><strong class="en" lang="en">Helpline</strong><small>[Phone number]</small></div></li>
-              <li><span class="apply__icon">✉️</span><div><strong class="te">ఈమెయిల్</strong><strong class="en" lang="en">Email</strong><small>[Official email]</small></div></li>
-              <li><span class="apply__icon">🕘</span><div><strong class="te">కార్యాలయ సమయాలు</strong><strong class="en" lang="en">Office hours</strong><small>[Working days &amp; hours]</small></div></li>
+              <li><span class="apply__icon">📍</span><div><strong class="te">భట్టిప్రోలు కేంద్రం</strong><strong class="en" lang="en">Bhattiprolu Center</strong><small>Old MVGRR Degree College Campus, Near Railway Gate, Bhattiprolu, Bapatla District, AP</small></div></li>
+              <li><span class="apply__icon">📞</span><div><strong class="te">హెల్ప్‌లైన్</strong><strong class="en" lang="en">Helpline</strong><small><a href="tel:+918919605460">+91 8919605460</a><br /><a href="tel:+918648222356">08648 222356</a></small></div></li>
+              <li><span class="apply__icon">🕘</span><div><strong class="te">కార్యాలయ సమయాలు</strong><strong class="en" lang="en">Office hours</strong><small>8 AM – 6 PM</small></div></li>
             </ul>
           </div>
         </div>
@@ -500,7 +470,7 @@
     </div>
     <div class="container footer__main">
       <div class="footer__col footer__about">
-        <h4><span class="te">డీడీయూ-జీకేవై ఆంధ్రప్రదేశ్</span><span class="en" lang="en">DDU-GKY Andhra Pradesh</span></h4>
+        <h4 class="footer__brand"><span class="te"><b class="brand-orange">డీడీయూ-జీకేవై</b>, భట్టిప్రోలు కేంద్రం, <em class="brand-green">ఆంధ్రప్రదేశ్</em></span><span class="en" lang="en"><b class="brand-orange">DDU-GKY</b>, Bhattiprolu Center, <em class="brand-green">Andhra Pradesh</em></span></h4>
         <p class="te">దీన్ దయాళ్ ఉపాధ్యాయ గ్రామీణ కౌశల్య యోజన: భారత ప్రభుత్వ గ్రామీణాభివృద్ధి మంత్రిత్వ శాఖ యొక్క ఉద్యోగ అనుసంధానిత నైపుణ్యాభివృద్ధి పథకం, ఆంధ్రప్రదేశ్‌లో సీడాప్ ద్వారా అమలు చేయబడుతోంది.</p>
         <p class="en" lang="en">Deen Dayal Upadhyaya Grameen Kaushalya Yojana: a placement-linked skill development programme of the Ministry of Rural Development, Government of India, run in Andhra Pradesh by SEEDAP.</p>
       </div>
@@ -512,7 +482,7 @@
         <a href="#courses"><span class="te">కోర్సులు</span><span class="en" lang="en">Courses</span></a>
         <a href="#faq"><span class="te">సందేహాలు</span><span class="en" lang="en">FAQ</span></a>
       </div>
-      <div class="footer__col">
+      <div class="footer__col footer__col--links">
         <h4><span class="te">ఉపయోగకరమైన లింకులు</span><span class="en" lang="en">Useful links</span></h4>
         <a href="https://kaushal.dord.gov.in/#/home" target="_blank" rel="noopener"><span class="te">కౌశల్ పోర్టల్ (నమోదు)</span><span class="en" lang="en">Kaushal portal (Registration)</span></a>
         <a href="https://rural.gov.in/" target="_blank" rel="noopener"><span class="te">గ్రామీణాభివృద్ధి మంత్రిత్వ శాఖ</span><span class="en" lang="en">Ministry of Rural Development</span></a>
